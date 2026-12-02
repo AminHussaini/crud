@@ -615,7 +615,7 @@ const MARKUP = `
       <line x1="40" y1="95" x2="150" y2="95" stroke="#5B4636" stroke-width="4"/>
 
       <!-- sticky notes -->
-      <g transform="rotate(-6 74 186)"><rect x="50" y="166" width="50" height="42" fill="#FFE27A"/><text x="75" y="184" font-family="Mukta,sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" fill="#5A4300">Result</text><text x="75" y="197" font-family="Mukta,sans-serif" font-size="8.5" text-anchor="middle" fill="#5A4300" id="stickyDate">30 Nov</text></g>
+      <g transform="rotate(-6 74 186)"><rect x="50" y="166" width="50" height="42" fill="#FFE27A"/><text x="75" y="184" font-family="Mukta,sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" fill="#5A4300">Result</text><text x="75" y="197" font-family="Mukta,sans-serif" font-size="8.5" text-anchor="middle" fill="#5A4300" id="stickyDate">30 Dec</text></g>
       <g transform="rotate(5 312 160)"><rect x="290" y="140" width="46" height="40" fill="#FF9EB5"/><text x="313" y="157" font-family="Mukta,sans-serif" font-size="8" text-anchor="middle" fill="#5A1023">Padhai</text><text x="313" y="170" font-family="Mukta,sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#5A1023">kal se</text></g>
 
       <!-- clock -->
@@ -1093,7 +1093,7 @@ const SCRIPT = `
 
   /* ---------- countdown ---------- */
   const EXAMS_DONE = new Date('2026-10-31T17:00');
-  const DEFAULT_DATE = '2026-11-30T12:00';
+  const DEFAULT_DATE = '2026-12-30T12:00';
   const cdInput = $('cdDate'), cdBox = $('countdown');
   const pad = n => String(n).padStart(2, '0');
   let resultAt;
